@@ -1,5 +1,10 @@
 # ROS 2 Messages for Handyman
 
+## Control HSR
+
+For ROS 2 messages used to control the robot, please refer to the page below.  
+[[RosMessage-HSR]]
+
 ## Messages from/to the moderator
 Basic competition messages are sent and received using the topics below.
 
